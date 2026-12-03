@@ -1,28 +1,6 @@
 {
- "generatedAt": "2026-12-01T23:26:26.985Z",
+ "generatedAt": "2026-12-03T03:18:20.233Z",
  "events": [
-  {
-   "id": "CAL-00bbdb70-a056d8de-01a0-59a46bf8-000066a5events%40columbia.edu-2026-12-01T18:00:00",
-   "title": "IIJS Film Series: \"The Floaters\"",
-   "start": "2026-12-01T18:00:00",
-   "venue": "Kent Hall, 1140 Amsterdam Ave. 617",
-   "type": "Film",
-   "price": "unknown",
-   "cost": "",
-   "desc": "Join us for an in-person film screening of The Floaters, followed by Q&A with director, Rachel Israel. Tuesday, December 1, at 6:00 p.m. | 617 Kent Hall Just fired from her rock band, Nomi (Jackie…",
-   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb70-a056d8de-01a0-59a46bf8-000066a5events%40columbia.edu&recurrenceId="
-  },
-  {
-   "id": "CAL-00bbdb71-a037f77c-01a0-3adff704-00006456events%40columbia.edu-2026-12-01T18:00:00",
-   "title": "Pop-Up Concerts: Steven Beck, piano",
-   "start": "2026-12-01T18:00:00",
-   "venue": "Miller Theatre, 2960 Broadway",
-   "type": "Concert",
-   "price": "unknown",
-   "cost": "",
-   "desc": "Pianist Steven Beck returns with a program that reflects his longstanding collaborations with some of today’s leading composers. Featuring works by Juri Seo, Charles Wuorinen, and John Zorn, the…",
-   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-a037f77c-01a0-3adff704-00006456events%40columbia.edu&recurrenceId="
-  },
   {
    "id": "CAL-00bbdb70-a06125bd-01a0-62b4bace-000031bcevents%40columbia.edu-2026-12-02T12:00:00",
    "title": "Eastern European Chamber Music",
@@ -86,7 +64,7 @@
    "type": "Performance",
    "price": "unknown",
    "cost": "",
-   "desc": "!!TICKETS ARE SOLD OUT!! Please follow us on Instagram @Columbia.ballet.collaborative to be informed as soon as any additional opportunities to see the show are posted! Livestream tickets are…",
+   "desc": "!!SHOW TICKETS ARE SOLD OUT!! Dress Rehearsal tickets are available at this link: https://events.columbia.edu/go/InvitedDressFall2026 Livestream tickets are available at this link:…",
    "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a099d4ae-01a0-9dcae900-00000096events%40columbia.edu&recurrenceId="
   },
   {
@@ -145,6 +123,17 @@
    "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-a11a8f2f-01a1-1c826c02-00007176events%40columbia.edu&recurrenceId="
   },
   {
+   "id": "CAL-00bbdb7c-a230e194-01a2-3385378d-00005b27events%40columbia.edu-2026-12-11T18:00:00",
+   "title": "Every Voice Choir's Holiday Caroling",
+   "start": "2026-12-11T18:00:00",
+   "venue": "The Forum at Columbia University, 601 W. 125th St. 2nd floor",
+   "type": "Concert",
+   "price": "unknown",
+   "cost": "",
+   "desc": "Every Voice Choirs performs a free community event in collaboration with The Lee C. Bollinger Forum at Columbia University. Join Every Voice Choirs for a free holiday event at The Lee C. Bollinger…",
+   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a230e194-01a2-3385378d-00005b27events%40columbia.edu&recurrenceId="
+  },
+  {
    "id": "CAL-00bbdb7c-a0c82d20-01a0-cb2ec2c8-0000061devents%40columbia.edu-2026-12-12T12:00:00",
    "title": "Lenfest Kids: 'Three Ages'",
    "start": "2026-12-12T12:00:00",
@@ -154,6 +143,17 @@
    "cost": "",
    "desc": "Comedian Buster Keaton stars in his own directorial debut as a determined suitor pursuing the love of his life across three different eras: the Stone Age, Ancient Rome, and the Roaring Twenties. Our…",
    "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a0c82d20-01a0-cb2ec2c8-0000061devents%40columbia.edu&recurrenceId="
+  },
+  {
+   "id": "CAL-00bbdb7c-a230e194-01a2-33551ce5-00005365events%40columbia.edu-2026-12-16T17:30:00",
+   "title": "Toothache: The Painful Truth About Oral Health Care Inequity Film",
+   "start": "2026-12-16T17:30:00",
+   "venue": "William Black Medical Research Building, 650 W. 168 St. Alumni Auditorium and Schaefer Awards Gallery",
+   "type": "Film",
+   "price": "unknown",
+   "cost": "",
+   "desc": "Join the Columbia University College of Dental Medicine and KinderSmile Foundation for a special screening of its award-winnning documentary exploring disparities in access to oral health care and…",
+   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a230e194-01a2-33551ce5-00005365events%40columbia.edu&recurrenceId="
   },
   {
    "id": "CAL-00bbdb71-a11a8f2f-01a1-1c87fe4a-000073cbevents%40columbia.edu-2027-01-20T18:30:00",
