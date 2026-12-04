@@ -1,28 +1,6 @@
 {
- "generatedAt": "2026-12-04T04:54:19.431Z",
+ "generatedAt": "2026-12-04T05:42:44.574Z",
  "events": [
-  {
-   "id": "CAL-00bbdb70-a0664bf3-01a0-6881e669-0000531devents%40columbia.edu-2026-12-03T18:30:00",
-   "title": "Screening of Saint Omer-History on Trial Film Series",
-   "start": "2026-12-03T18:30:00",
-   "venue": "Buell Hall, 515 W. 116 St. East Gallery",
-   "type": "Film",
-   "price": "unknown",
-   "cost": "",
-   "desc": "Saint Omer Alice Diop, 2022, 122 min. Screening followed by a discussion with Aubrey Gabel and Zo&euml; L. Henry Inspired by a real contemporary French trial, Saint Omer follows a novelist observing…",
-   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb70-a0664bf3-01a0-6881e669-0000531devents%40columbia.edu&recurrenceId="
-  },
-  {
-   "id": "CAL-00bbdb71-9eab6da0-019e-ad74d549-000042d1events%40columbia.edu-2026-12-03T19:30:00",
-   "title": "The Tallis Scholars: Hail Mary",
-   "start": "2026-12-03T19:30:00",
-   "venue": "Church of St. Mary the Virgin, 145 W. 46 St.",
-   "type": "Concert",
-   "price": "unknown",
-   "cost": "",
-   "desc": "The esteemed Tallis Scholars return for their annual holiday appearance with a concert celebrating music in praise of the Virgin Mary. From beloved settings of Ave Maria and Salve regina to a world…",
-   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-9eab6da0-019e-ad74d549-000042d1events%40columbia.edu&recurrenceId="
-  },
   {
    "id": "CAL-00bbdb71-a1fd5d6c-01a1-ffe97e01-000046bdevents%40columbia.edu-2026-12-04T19:00:00",
    "title": "Louis Armstrong Jazz Performance Program Presents: Linda Oh",
@@ -187,6 +165,17 @@
    "cost": "",
    "desc": "Robert Bresson, 1971, 82 min. The rarely screened Four Nights of a Dreamer is Robert Bresson’s great forgotten masterpiece, a stark yet haunting ode to romantic idealism and the capriciousness of…",
    "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-a11a8f2f-01a1-1c87fe4a-000073cbevents%40columbia.edu&recurrenceId="
+  },
+  {
+   "id": "CAL-00bbdb70-a230d87d-01a2-33269af2-00005d02events%40columbia.edu-2027-02-02T18:30:00",
+   "title": "Just Look Up: Documentary Screening",
+   "start": "2027-02-02T18:30:00",
+   "venue": "TBD",
+   "type": "Film",
+   "price": "unknown",
+   "cost": "",
+   "desc": "Join us for a special pre-release screening of Just Look Up , a documentary that follows Climate Defiance organizers as they use direct action to challenge the fossil fuel industry. After the film,…",
+   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb70-a230d87d-01a2-33269af2-00005d02events%40columbia.edu&recurrenceId="
   }
  ]
 }
