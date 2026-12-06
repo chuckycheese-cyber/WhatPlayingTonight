@@ -1,39 +1,6 @@
 {
- "generatedAt": "2026-12-05T13:58:39.131Z",
+ "generatedAt": "2026-12-06T12:44:28.303Z",
  "events": [
-  {
-   "id": "CAL-00bbdb70-a235fefe-01a2-3845ba5e-00005f7devents%40columbia.edu-2026-12-05T14:00:00",
-   "title": "Fall Chamber Festival (Free Event)",
-   "start": "2026-12-05T14:00:00",
-   "venue": "Casa Italiana, 1161 Amsterdam Ave. Teatro",
-   "type": "Concert",
-   "price": "unknown",
-   "cost": "",
-   "desc": "The Music Performance Program presents the Fall Chamber Festival on Saturday, December 5th, 2026 at 2, 3:30, and 5 PM and Sunday, December 6th, 2026 at 2 PM, at the Teatro at the Italian Academy…",
-   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb70-a235fefe-01a2-3845ba5e-00005f7devents%40columbia.edu&recurrenceId="
-  },
-  {
-   "id": "CAL-00bbdb7c-a099d4ae-01a0-9dcae900-00000096events%40columbia.edu-2026-12-05T19:00:00",
-   "title": "Columbia Ballet Collaborative's 20th Anniversary Gala",
-   "start": "2026-12-05T19:00:00",
-   "venue": "The Ailey Citigroup Theater, 405 West 55th Street",
-   "type": "Performance",
-   "price": "unknown",
-   "cost": "",
-   "desc": "!!SHOW TICKETS ARE SOLD OUT!! Dress Rehearsal tickets are available at this link: https://events.columbia.edu/go/InvitedDressFall2026 Livestream tickets are available at this link:…",
-   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a099d4ae-01a0-9dcae900-00000096events%40columbia.edu&recurrenceId="
-  },
-  {
-   "id": "CAL-00bbdb71-9eab6da0-019e-ad5e2bc2-00003fd5events%40columbia.edu-2026-12-05T19:30:00",
-   "title": "Anthony Hervey Septet",
-   "start": "2026-12-05T19:30:00",
-   "venue": "Miller Theatre, 2960 Broadway",
-   "type": "Concert",
-   "price": "unknown",
-   "cost": "",
-   "desc": "Trumpeter and composer Anthony Hervey, a leading voice in jazz and prot&eacute;g&eacute; of Wynton Marsalis, returns to the Miller stage with his Septet. Blending the complexities of jazz with…",
-   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-9eab6da0-019e-ad5e2bc2-00003fd5events%40columbia.edu&recurrenceId="
-  },
   {
    "id": "CAL-00bbdb70-a235fefe-01a2-3853a441-00006193events%40columbia.edu-2026-12-06T12:00:00",
    "title": "Fall Jazz and World Music Festival (Free Concerts)",
@@ -154,6 +121,17 @@
    "cost": "",
    "desc": "Join us for a special pre-release screening of Just Look Up , a documentary that follows Climate Defiance organizers as they use direct action to challenge the fossil fuel industry. After the film,…",
    "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb70-a230d87d-01a2-33269af2-00005d02events%40columbia.edu&recurrenceId="
+  },
+  {
+   "id": "CAL-00bbdb71-9eab6da0-019e-ad3778a7-00003a77events%40columbia.edu-2027-02-04T19:30:00",
+   "title": "Composer Portraits: Sam Pluta",
+   "start": "2027-02-04T19:30:00",
+   "venue": "Miller Theatre, 2960 Broadway",
+   "type": "Concert",
+   "price": "unknown",
+   "cost": "",
+   "desc": "Sam Pluta, a Guggenheim Fellow, is a composer, sound artist, and electronics performer whose work explores the visceral interplay between live musicians and reactive computerized sound. He joins…",
+   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-9eab6da0-019e-ad3778a7-00003a77events%40columbia.edu&recurrenceId="
   }
  ]
 }
