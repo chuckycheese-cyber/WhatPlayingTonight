@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T16:37:42.097Z",
+ "generatedAt": "2026-12-08T15:00:39.208Z",
  "events": [
   {
    "id": "CAL-00bbdb71-a18bdb36-01a1-905f81ed-00004d8cevents%40columbia.edu-2026-12-08T15:00:00",
@@ -121,6 +121,17 @@
    "cost": "",
    "desc": "Sam Pluta, a Guggenheim Fellow, is a composer, sound artist, and electronics performer whose work explores the visceral interplay between live musicians and reactive computerized sound. He joins…",
    "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-9eab6da0-019e-ad3778a7-00003a77events%40columbia.edu&recurrenceId="
+  },
+  {
+   "id": "CAL-00bbdb71-9eab6da0-019e-ad5f7da3-00003fecevents%40columbia.edu-2027-02-06T19:30:00",
+   "title": "Craig Taborn Dream Archives Trio",
+   "start": "2027-02-06T19:30:00",
+   "venue": "Miller Theatre, 2960 Broadway",
+   "type": "Concert",
+   "price": "unknown",
+   "cost": "",
+   "desc": "A 2025 MacArthur Fellow, the Brooklyn-based composer and pianist Craig Taborn is \"a singular figure among improvisers of his generation\" (DownBeat). For this concert, he collaborates with two equally…",
+   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-9eab6da0-019e-ad5f7da3-00003fecevents%40columbia.edu&recurrenceId="
   }
  ]
 }
