@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T15:00:39.208Z",
+ "generatedAt": "2026-12-08T16:11:05.428Z",
  "events": [
   {
    "id": "CAL-00bbdb71-a18bdb36-01a1-905f81ed-00004d8cevents%40columbia.edu-2026-12-08T15:00:00",
@@ -99,6 +99,17 @@
    "cost": "",
    "desc": "Robert Bresson, 1971, 82 min. The rarely screened Four Nights of a Dreamer is Robert Bresson’s great forgotten masterpiece, a stark yet haunting ode to romantic idealism and the capriciousness of…",
    "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-a11a8f2f-01a1-1c87fe4a-000073cbevents%40columbia.edu&recurrenceId="
+  },
+  {
+   "id": "CAL-00bbdb7c-a254eea3-01a2-565d20a7-000034cbevents%40columbia.edu-2027-02-02T18:15:00",
+   "title": "Exhibit Opening Reception. Archive of Public Protest",
+   "start": "2027-02-02T18:15:00",
+   "venue": "International Affairs Building, 420 W. 118 St. Harriman Institute Atrium, 12th floor",
+   "type": "Exhibition",
+   "price": "unknown",
+   "cost": "",
+   "desc": "Registration REQUIRED by 4pm on February 1, 2027 in order to attend this event. Please join the Harriman Institute for the opening reception of the exhibit Archive of Public Protest . The Archive of…",
+   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a254eea3-01a2-565d20a7-000034cbevents%40columbia.edu&recurrenceId="
   },
   {
    "id": "CAL-00bbdb70-a230d87d-01a2-33269af2-00005d02events%40columbia.edu-2027-02-02T18:30:00",
