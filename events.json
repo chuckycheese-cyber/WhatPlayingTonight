@@ -1,17 +1,6 @@
 {
- "generatedAt": "2026-12-12T20:23:04.490Z",
+ "generatedAt": "2026-12-13T18:38:49.652Z",
  "events": [
-  {
-   "id": "CAL-00bbdb7c-a0c82d20-01a0-cb2ec2c8-0000061devents%40columbia.edu-2026-12-12T12:00:00",
-   "title": "Lenfest Kids: 'Three Ages'",
-   "start": "2026-12-12T12:00:00",
-   "venue": "Lenfest Center for the Arts, 615 W. 129 St. Katharina Otto-Bernstein Screening Room (Second Floor)",
-   "type": "Film",
-   "price": "unknown",
-   "cost": "",
-   "desc": "Comedian Buster Keaton stars in his own directorial debut as a determined suitor pursuing the love of his life across three different eras: the Stone Age, Ancient Rome, and the Roaring Twenties. Our…",
-   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a0c82d20-01a0-cb2ec2c8-0000061devents%40columbia.edu&recurrenceId="
-  },
   {
    "id": "CAL-00bbdb7c-a230e194-01a2-33551ce5-00005365events%40columbia.edu-2026-12-16T17:30:00",
    "title": "Toothache: The Painful Truth About Oral Health Care Inequity Film",
@@ -77,6 +66,17 @@
    "cost": "",
    "desc": "A 2025 MacArthur Fellow, the Brooklyn-based composer and pianist Craig Taborn is \"a singular figure among improvisers of his generation\" (DownBeat). For this concert, he collaborates with two equally…",
    "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-9eab6da0-019e-ad5f7da3-00003fecevents%40columbia.edu&recurrenceId="
+  },
+  {
+   "id": "CAL-00bbdb71-9eab6da0-019e-ad76886a-000042e1events%40columbia.edu-2027-02-11T19:30:00",
+   "title": "Quince Ensemble: Cantus ad Fontem: The Sound of Water",
+   "start": "2027-02-11T19:30:00",
+   "venue": "Church of St. Mary the Virgin, 145 W. 46 St.",
+   "type": "Concert",
+   "price": "unknown",
+   "cost": "",
+   "desc": "In their series debut, the acclaimed Quince Ensemble performs medieval and Renaissance works centered on texts about water. Through music by composers such as Machaut, Palestrina, and Sheppard, the…",
+   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-9eab6da0-019e-ad76886a-000042e1events%40columbia.edu&recurrenceId="
   }
  ]
 }
