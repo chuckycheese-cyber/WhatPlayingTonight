@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T11:25:46.803Z",
+ "generatedAt": "2026-12-18T10:11:51.315Z",
  "events": [
   {
    "id": "CAL-00bbdb71-a11a8f2f-01a1-1c87fe4a-000073cbevents%40columbia.edu-2027-01-20T18:30:00",
@@ -77,6 +77,17 @@
    "cost": "",
    "desc": "In their series debut, the acclaimed Quince Ensemble performs medieval and Renaissance works centered on texts about water. Through music by composers such as Machaut, Palestrina, and Sheppard, the…",
    "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-9eab6da0-019e-ad76886a-000042e1events%40columbia.edu&recurrenceId="
+  },
+  {
+   "id": "CAL-00bbdb71-a25f363a-01a2-6213d962-0000608fevents%40columbia.edu-2027-02-16T18:00:00",
+   "title": "Pop-Up Concerts: Polarity - world premiere for violin and percussion",
+   "start": "2027-02-16T18:00:00",
+   "venue": "Miller Theatre, 2960 Broadway",
+   "type": "Concert",
+   "price": "unknown",
+   "cost": "",
+   "desc": "Christopher Otto, violinist with the acclaimed JACK Quartet, has been a frequent presence on the Miller stage for the past two decades. For this concert, he takes center stage in a striking new…",
+   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-a25f363a-01a2-6213d962-0000608fevents%40columbia.edu&recurrenceId="
   }
  ]
 }
