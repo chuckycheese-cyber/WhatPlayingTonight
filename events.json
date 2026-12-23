@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T12:23:25.764Z",
+ "generatedAt": "2026-12-23T11:03:23.621Z",
  "events": [
   {
    "id": "CAL-00bbdb71-a11a8f2f-01a1-1c87fe4a-000073cbevents%40columbia.edu-2027-01-20T18:30:00",
@@ -22,17 +22,6 @@
    "cost": "",
    "desc": "Longtime Miller collaborator and versatile percussionist Ross Karre returns to the Miller stage with distinguished violinist Emily Cornelius for a program exploring the rich sonic possibilities of…",
    "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-a25f363a-01a2-620da7ed-00005ff6events%40columbia.edu&recurrenceId="
-  },
-  {
-   "id": "CAL-00bbdb7c-a297e0c3-01a2-98a92497-000012ceevents%40columbia.edu-2027-01-28T18:30:00",
-   "title": "Film Screening & Discussion. Yasa",
-   "start": "2027-01-28T18:30:00",
-   "venue": "International Affairs Building, 420 W. 118 St. Marshall D. Shulman Seminar Room, 1219",
-   "type": "Film",
-   "price": "unknown",
-   "cost": "",
-   "desc": "Registration REQUIRED by 4pm on January 27, 2027 in order to attend this event. Please join the Harriman Institute and the Ukrainian Film Club of Columbia University for the opening of the Club's…",
-   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a297e0c3-01a2-98a92497-000012ceevents%40columbia.edu&recurrenceId="
   },
   {
    "id": "CAL-00bbdb7c-a254eea3-01a2-565d20a7-000034cbevents%40columbia.edu-2027-02-02T18:15:00",
@@ -99,6 +88,17 @@
    "cost": "",
    "desc": "Christopher Otto, violinist with the acclaimed JACK Quartet, has been a frequent presence on the Miller stage for the past two decades. For this concert, he takes center stage in a striking new…",
    "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-a25f363a-01a2-6213d962-0000608fevents%40columbia.edu&recurrenceId="
+  },
+  {
+   "id": "CAL-00bbdb7c-a297e0c3-01a2-98a92497-000012ceevents%40columbia.edu-2027-02-17T18:30:00",
+   "title": "Film Screening & Discussion. Yasa",
+   "start": "2027-02-17T18:30:00",
+   "venue": "International Affairs Building, 420 W. 118 St. Marshall D. Shulman Seminar Room, 1219",
+   "type": "Film",
+   "price": "unknown",
+   "cost": "",
+   "desc": "Registration REQUIRED by 4pm on February 16, 2027 in order to attend this event. Please join the Harriman Institute and the Ukrainian Film Club of Columbia University for the opening of the Club's…",
+   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a297e0c3-01a2-98a92497-000012ceevents%40columbia.edu&recurrenceId="
   }
  ]
 }
