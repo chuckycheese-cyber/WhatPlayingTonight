@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T12:51:50.904Z",
+ "generatedAt": "2027-01-01T11:58:03.718Z",
  "events": [
   {
    "id": "CAL-00bbdb71-a11a8f2f-01a1-1c87fe4a-000073cbevents%40columbia.edu-2027-01-20T18:30:00",
@@ -99,6 +99,17 @@
    "cost": "",
    "desc": "Registration REQUIRED by 4pm on February 16, 2027 in order to attend this event. Please join the Harriman Institute and the Ukrainian Film Club of Columbia University for the opening of the Club's…",
    "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a297e0c3-01a2-98a92497-000012ceevents%40columbia.edu&recurrenceId="
+  },
+  {
+   "id": "CAL-00bbdb71-a27e1c94-01a2-80e194e1-0000572aevents%40columbia.edu-2027-03-02T18:00:00",
+   "title": "IIJS Film Series: Our Bodies and Other Shames",
+   "start": "2027-03-02T18:00:00",
+   "venue": "Kent Hall, 1140 Amsterdam Ave. 617",
+   "type": "Film",
+   "price": "unknown",
+   "cost": "",
+   "desc": "Join us for an in-person screening of Our Bodies and Other Shames , followed by a discussion with screenwriter, producer, and co-star Malka Wallick . Tuesday, March 2, at 6:00 p.m. | 617 Kent Hall…",
+   "url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-a27e1c94-01a2-80e194e1-0000572aevents%40columbia.edu&recurrenceId="
   }
  ]
 }
